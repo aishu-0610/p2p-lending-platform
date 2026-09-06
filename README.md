@@ -199,7 +199,3 @@ sudo systemctl start oracle-xe-21c
 
 ---
 
-## 👨‍💻 Project by
-
-2nd Year CS Student — DBMS Project
-Oracle + Flask + Streamlit
